@@ -1,0 +1,9 @@
+# ECU Test Configuration
+
+ECU_NAME = "BMS_ECU"
+
+NOMINAL_VOLTAGE = 12.0
+
+MIN_VOLTAGE = 9.0
+
+MAX_VOLTAGE = 16.0
